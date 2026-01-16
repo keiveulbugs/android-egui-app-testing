@@ -27,10 +27,14 @@ min_sdk_version = 29
 target_sdk_version = 36
 
 # This needs to be turned on for cargo apk2.
+[package.metadata.android.application]
+# needed
+has_code = false
+
 [[package.metadata.android.application.activity]]
 name = "android.app.NativeActivity"
 [[package.metadata.android.application.activity.meta_data]]
-name = "android.app.androidapp"
+name = "android.app.lib_name"
 value = "androidapp"
 [[package.metadata.android.application.activity.intent_filter]]
 actions = ["android.intent.action.VIEW", "android.intent.action.MAIN"]
